@@ -12,19 +12,6 @@
     "publish_at": "2026-11-16T17:32:10+09:00",
     "discovered_at": "2026-11-17"
   },
-  "n3812fbf14f02": {
-    "key": "n3812fbf14f02",
-    "url": "https://note.com/oomoriseigo/n/n3812fbf14f02",
-    "title": "IRT800による医学部CBT完全攻略ガイド",
-    "author": "oomoriseigo",
-    "follower_count": 15,
-    "like_count": 112,
-    "ratio": 7.466666666666667,
-    "tag": "education",
-    "eyecatch": "https://assets.st-note.com/production/uploads/images/336109242/rectangle_large_type_2_c5c54bbde49e65cbdc1abb4382898ed2.png?fit=bounds&quality=85&width=1280",
-    "publish_at": "2026-11-15T01:59:14+09:00",
-    "discovered_at": "2026-11-17"
-  },
   "n102d53098c1a": {
     "key": "n102d53098c1a",
     "url": "https://note.com/just_laelia3095/n/n102d53098c1a",
@@ -720,8 +707,8 @@
     "title": "河合郁人くん頑張れブログ（考察多め）",
     "author": "めいめい",
     "follower_count": 100,
-    "like_count": 613,
-    "ratio": 6.13,
+    "like_count": 620,
+    "ratio": 6.2,
     "tag": "entertainment",
     "eyecatch": "https://assets.st-note.com/production/uploads/images/346931641/rectangle_large_type_2_3062ebf1bc4f9989f5bda86afb15643e.png?fit=bounds&quality=85&width=1280",
     "publish_at": "2026-12-09T14:41:20+09:00",
@@ -772,8 +759,8 @@
     "title": "盛れミ新規、モーニング娘。を知る",
     "author": "ヤガミ",
     "follower_count": 3,
-    "like_count": 109,
-    "ratio": 36.333333333333336,
+    "like_count": 112,
+    "ratio": 37.333333333333336,
     "tag": "entertainment",
     "eyecatch": "",
     "publish_at": "2026-12-10T23:00:49+09:00",
@@ -791,5 +778,44 @@
     "eyecatch": "https://assets.st-note.com/production/uploads/images/348631392/rectangle_large_type_2_4995b0d8bb7eafd8b2e4866d79f51549.jpeg?fit=bounds&quality=85&width=1280",
     "publish_at": "2026-12-13T10:49:31+09:00",
     "discovered_at": "2026-12-13"
+  },
+  "nab36751cf926": {
+    "key": "nab36751cf926",
+    "url": "https://note.com/trk_lf_/n/nab36751cf926",
+    "title": "プチプラオンリー！毎日をご機嫌にするベストバイ2026",
+    "author": "他力ちゃん",
+    "follower_count": 16,
+    "like_count": 137,
+    "ratio": 8.5625,
+    "tag": "beauty",
+    "eyecatch": "",
+    "publish_at": "2026-12-13T20:05:28+09:00",
+    "discovered_at": "2026-12-15"
+  },
+  "n92cc1c8f64e5": {
+    "key": "n92cc1c8f64e5",
+    "url": "https://note.com/real_slug8569/n/n92cc1c8f64e5",
+    "title": "舞台「けものフレンズ」の感想を書こうと思ったけど、それどころじゃなかった話",
+    "author": "ぜっと",
+    "follower_count": 12,
+    "like_count": 102,
+    "ratio": 8.5,
+    "tag": "entertainment",
+    "eyecatch": "https://assets.st-note.com/production/uploads/images/348242527/rectangle_large_type_2_7ef0400157f930eb430f9888a332bbc0.png?fit=bounds&quality=85&width=1280",
+    "publish_at": "2026-12-12T01:46:31+09:00",
+    "discovered_at": "2026-12-15"
+  },
+  "nb13a499f8b20": {
+    "key": "nb13a499f8b20",
+    "url": "https://note.com/real_quince6143/n/nb13a499f8b20",
+    "title": "2026年美味しかったもの｜私ごと",
+    "author": "ざ",
+    "follower_count": 12,
+    "like_count": 129,
+    "ratio": 10.75,
+    "tag": "gourmet",
+    "eyecatch": "https://assets.st-note.com/production/uploads/images/349463416/rectangle_large_type_2_52e34cba98d6f60b68777bdaa53b8ec4.jpg?fit=bounds&quality=85&width=1280",
+    "publish_at": "2026-12-14T12:40:36+09:00",
+    "discovered_at": "2026-12-15"
   }
 }
